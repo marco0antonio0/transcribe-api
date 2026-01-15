@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-multipart
+
+torch
+torchaudio
+torchvision
+
+openai-whisper
+ffmpeg-python
+numpy

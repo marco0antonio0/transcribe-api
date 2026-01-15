@@ -1,0 +1,12 @@
+version: "3.9"
+services:
+  transcribe_api:
+    build: .
+    environment:
+      API_KEY: "DEFINA_SUA_SENHA_AQUI_DA_API"
+      TORCH_DISABLE_DNNL: "1"
+      OMP_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+    ports:
+      - "8022:8022"
+    restart: unless-stopped
