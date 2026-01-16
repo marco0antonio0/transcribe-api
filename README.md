@@ -1,6 +1,11 @@
-# Transcribe Audio API
+<p align="center">
+  <img src="/images/logo.png" width="170" alt="Transcribe Audio API">
+</p>
 
+<h1 align="center">Transcribe Audio API</h1>
 API FastAPI para transcrição de áudio com Whisper, pronta para rodar via Docker.
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Requests](https://img.shields.io/badge/Requests-2F6F8E?style=for-the-badge&logo=python&logoColor=white) ![Whisper](https://img.shields.io/badge/Whisper-111111?style=for-the-badge&logo=openai&logoColor=white)
 
 ## Requisitos
 
